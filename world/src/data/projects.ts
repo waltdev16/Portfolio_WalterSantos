@@ -49,8 +49,8 @@ const entries: ProjectEntry[] = [
       es: "Aplicación interactiva de práctica para TOEIC Speaking, preguntas 8 a 10, con ejercicios cronometrados, apoyo de vocabulario y dinámica para participantes.",
     },
     stack: ["React", "TypeScript"],
-    link: null,
-    repository: null,
+    link: "https://waltdev16.github.io/Speaking_Practice/",
+    repository: "https://github.com/waltdev16/Speaking_Practice",
   },
   {
     id: "hotspots",
